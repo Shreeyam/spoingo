@@ -22,8 +22,10 @@ const hasSkillValue = (value) => (Array.isArray(value) ? value.length > 0 : Bool
 
 export default function About() {
     const { biography, cv } = siteConfig;
-    const bulletList = cv?.compactBullets
-        ? 'list-disc list-outside ml-5 space-y-1 text-[0.95rem] leading-normal text-foreground/80'
+    const compact = cv?.compactBullets;
+    const headingGap = compact ? 'mb-2' : 'mb-4';
+    const bulletList = compact
+        ? 'list-disc list-outside ml-5 space-y-0.5 text-[0.95rem] leading-normal text-foreground/80'
         : 'list-disc list-outside ml-5 space-y-2 text-[0.95rem] leading-relaxed text-foreground/80';
     const publications = [...(cv?.publications || [])]
         .sort((a, b) => (b.sortYear || b.year || 0) - (a.sortYear || a.year || 0));
@@ -32,21 +34,21 @@ export default function About() {
 
     return (
         <Layout>
-            <PageArticle>
+            <PageArticle compact={compact}>
                 <AuthorHeader />
 
                 <IntroParagraphs paragraphs={biography.paragraphs} count={2} />
 
                 {cv?.education?.length > 0 && (
-                    <PageSection title="Education">
-                        <div className="space-y-6">
+                    <PageSection title="Education" headingClassName={headingGap}>
+                        <div className={compact ? 'space-y-4' : 'space-y-6'}>
                             {cv.education.map((edu) => (
                                 <article key={edu.institution}>
                                     <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
                                         <h3 className="font-bold">{edu.institution}</h3>
                                         {edu.years && <span className="text-sm text-muted-foreground">{edu.years}</span>}
                                     </div>
-                                    <div className="mt-3 space-y-4">
+                                    <div className={compact ? 'mt-1 space-y-2' : 'mt-3 space-y-4'}>
                                         {edu.degrees.map((degree) => (
                                             <div key={degree.title}>
                                                 <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
@@ -74,8 +76,8 @@ export default function About() {
                 )}
 
                 {cv?.experience?.length > 0 && (
-                    <PageSection title="Experience">
-                        <div className="space-y-7">
+                    <PageSection title="Experience" headingClassName={headingGap}>
+                        <div className={compact ? 'space-y-5' : 'space-y-7'}>
                             {cv.experience.map((exp) => (
                                 <article key={`${exp.company}-${exp.years}`}>
                                     <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between">
@@ -86,7 +88,7 @@ export default function About() {
                                         <p className="text-sm font-bold text-foreground/80">{exp.title}</p>
                                         <span className="text-sm text-muted-foreground">{exp.location}</span>
                                     </div>
-                                    <ul className={`${cv.compactBullets ? 'mt-2' : 'mt-3'} ${bulletList}`}>
+                                    <ul className={`${compact ? 'mt-1' : 'mt-3'} ${bulletList}`}>
                                         {exp.bullets.map((bullet) => (
                                             <li key={bullet}>{bullet}</li>
                                         ))}
@@ -98,8 +100,8 @@ export default function About() {
                 )}
 
                 {skillEntries.length > 0 && (
-                    <PageSection title="Skills">
-                        <div className="space-y-2 text-[0.95rem] leading-relaxed text-foreground/80">
+                    <PageSection title="Skills" headingClassName={headingGap}>
+                        <div className={`text-[0.95rem] text-foreground/80 ${compact ? 'space-y-1 leading-normal' : 'space-y-2 leading-relaxed'}`}>
                             {skillEntries.map(([key, value]) => (
                                 <p key={key}><strong>{skillLabel(key)}:</strong> {skillValue(value)}</p>
                             ))}
@@ -108,7 +110,7 @@ export default function About() {
                 )}
 
                 {cv?.awards?.length > 0 && (
-                    <PageSection title="Awards">
+                    <PageSection title="Awards" headingClassName={headingGap}>
                         <ul className={bulletList}>
                             {cv.awards.map((award) => (
                                 <li key={award}>{award}</li>
@@ -118,8 +120,8 @@ export default function About() {
                 )}
 
                 {publications.length > 0 && (
-                    <PageSection id="publications" title="Publications" headingClassName="mb-5">
-                        <div className="space-y-6">
+                    <PageSection id="publications" title="Publications" headingClassName={compact ? 'mb-2' : 'mb-5'}>
+                        <div className={compact ? 'space-y-4' : 'space-y-6'}>
                             {publications.map((pub) => (
                                 <PublicationCard key={`${pub.title}-${pub.year}`} pub={pub} />
                             ))}
@@ -128,7 +130,7 @@ export default function About() {
                 )}
 
                 {otherParagraphs.length > 0 && (
-                    <PageSection title="Other Projects">
+                    <PageSection title="Other Projects" headingClassName={headingGap}>
                         <div className="space-y-4 text-[0.95rem] leading-relaxed text-foreground/80">
                             {otherParagraphs.map((paragraph, i) => (
                                 <p key={i} dangerouslySetInnerHTML={{ __html: paragraph }} />
