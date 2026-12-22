@@ -78,6 +78,7 @@ const siteConfig = {
     // CV DATA
     // ===================
     cv: {
+        selectedPublicationsTitle: "Selected Publications",
         selectedResearch: [
             {
                 title: "Differentiable Satellite Constellation Configuration",
@@ -223,12 +224,14 @@ const siteConfig = {
                 authors: "Shreeyam Kacker, Kerri Cahoy",
                 note: "in prep.",
                 sortYear: 2027,
+                selected: true,
             },
             {
                 title: "Multi-Agent Reinforcement Learning for Spacecraft Electromagnetic Formation Flight with Transformer Policies",
                 authors: "Josef Biberstein, Shreeyam Kacker, Kerri Cahoy, Sertac Karaman",
                 note: "in prep.; targeting ICRA 2027",
                 sortYear: 2027,
+                selected: true,
             },
             {
                 title: "Folded Lightweight Actuator Positioning System (FLAPS)",
@@ -250,6 +253,7 @@ const siteConfig = {
                 note: "AIAA SCITECH 2022 Forum",
                 year: 2022,
                 url: "https://arc.aiaa.org/doi/10.2514/6.2022-0646",
+                selected: true,
             },
             {
                 title: "MOEMS-based lens-assisted beam steering for free-space optical communications",
@@ -314,6 +318,7 @@ const siteConfig = {
                 note: "IEEE Transactions on Geoscience and Remote Sensing 61",
                 year: 2023,
                 url: "https://ieeexplore.ieee.org/document/10124788",
+                selected: true,
             },
             {
                 title: "Optical Performance of Commercial Liquid Lens Assemblies in Microgravity",

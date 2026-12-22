@@ -35,7 +35,7 @@ export default async function HomePage() {
                 )}
 
                 {selected.length > 0 && (
-                    <PageSection title="Publications" headingClassName="mb-5">
+                    <PageSection title={cv.selectedPublicationsTitle || "Publications"} headingClassName="mb-5">
                         <div className="space-y-6">
                             {selected.map((pub, i) => (
                                 <PublicationCard key={i} pub={pub} />
