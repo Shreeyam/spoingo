@@ -22,6 +22,9 @@ const hasSkillValue = (value) => (Array.isArray(value) ? value.length > 0 : Bool
 
 export default function About() {
     const { biography, cv } = siteConfig;
+    const bulletList = cv?.compactBullets
+        ? 'list-disc list-outside ml-5 space-y-1 text-[0.95rem] leading-normal text-foreground/80'
+        : 'list-disc list-outside ml-5 space-y-2 text-[0.95rem] leading-relaxed text-foreground/80';
     const publications = [...(cv?.publications || [])]
         .sort((a, b) => (b.sortYear || b.year || 0) - (a.sortYear || a.year || 0));
     const otherParagraphs = biography.paragraphs.slice(2);
@@ -83,7 +86,7 @@ export default function About() {
                                         <p className="text-sm font-bold text-foreground/80">{exp.title}</p>
                                         <span className="text-sm text-muted-foreground">{exp.location}</span>
                                     </div>
-                                    <ul className="mt-3 list-disc list-outside ml-5 space-y-2 text-[0.95rem] leading-relaxed text-foreground/80">
+                                    <ul className={`${cv.compactBullets ? 'mt-2' : 'mt-3'} ${bulletList}`}>
                                         {exp.bullets.map((bullet) => (
                                             <li key={bullet}>{bullet}</li>
                                         ))}
@@ -106,7 +109,7 @@ export default function About() {
 
                 {cv?.awards?.length > 0 && (
                     <PageSection title="Awards">
-                        <ul className="list-disc list-outside ml-5 space-y-2 text-[0.95rem] leading-relaxed text-foreground/80">
+                        <ul className={bulletList}>
                             {cv.awards.map((award) => (
                                 <li key={award}>{award}</li>
                             ))}

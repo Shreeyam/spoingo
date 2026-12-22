@@ -134,6 +134,8 @@ const siteConfig = {
             },
         ],
 
+        compactBullets: true,
+
         // Work experience entries
         experience: [
             {
@@ -142,11 +144,15 @@ const siteConfig = {
                 location: "San Francisco, CA",
                 years: "2022–Present",
                 bullets: [
-                    "Designed Planet's GPU platform for onboard machine learning as the edge computing team's first engineer. Tested NVIDIA Jetson Orin and Thor for radiation tolerance at the UC Davis cyclotron.",
-                    "Continued self-supervised pretraining of DINOv3 ViT-L on 20M RGB and panchromatic satellite scenes using PyTorch DDP for distributed training across 8 NVIDIA Blackwell GPUs. In-domain linear probe scores improved by up to 8 percentage points over the original backbone.",
-                    "Developed onboard inference systems for NVIDIA GPUs and AI Engines on AMD's Versal FPGA platform. Deployed a pipeline integrating camera drivers, model serving, and flight software.",
-                    "Integrated real-time vision predictions into constraint-based planning for autonomous satellite tasking.",
-                    "Designed and prototyped a secondary autonomy payload for spacecraft, wrote its flight software, and worked with the manufacturing team to build and qualify 30 flight units.",
+                    "Designed Planet’s onboard GPU platform as the first engineer on the edge computing team.",
+                    "Tested NVIDIA Jetson Orin and Thor for radiation tolerance at the UC Davis cyclotron. The Thor results were announced at NVIDIA GTC 2026.",
+                    "Continued self-supervised pretraining of DINOv3 ViT-L on 20M RGB and panchromatic satellite scenes using PyTorch DDP across 8 NVIDIA Blackwell GPUs. In-domain linear probe scores improved by up to 8 percentage points over the original backbone.",
+                    "Trained vision models for scene classification and change detection on Planet imagery.",
+                    "Distilled CLIP-style vision-language models to 8M parameters for onboard semantic filtering.",
+                    "Deployed an onboard inference pipeline integrating NVIDIA GPUs, camera drivers, model serving, and the main flight computer.",
+                    "Used programmable logic on an AMD Versal FPGA to downsample images and AI Engines to screen out cloudy and open-water tiles before GPU inference.",
+                    "Built algorithms that use real-time vision predictions and a constraint-based planner to reschedule satellite imaging tasks.",
+                    "Designed and prototyped a secondary autonomy payload, wrote its flight software, and worked with manufacturing to build and qualify 30 flight units for spacecraft.",
                 ],
             },
             {
@@ -155,11 +161,12 @@ const siteConfig = {
                 location: "Cambridge, MA",
                 years: "2020–2025",
                 bullets: [
-                    "Developed algorithms for planning under uncertainty using learned lookahead heuristics and mixed-integer optimization. Improved schedule utility by 40–100% over conventional scheduling for equally weighted targets.",
+                    "Developed planning algorithms for satellite imaging under uncertain cloud cover. For equally weighted targets, dynamic scheduling improved schedule utility by 40–100% over conventional scheduling.",
+                    "Combined learned lookahead heuristics with mixed-integer optimization. Reinforcement learning heuristics outperformed greedy and analytical baselines.",
                     "Developed a differentiable approach to constellation design by relaxing coverage and revisit objectives.",
-                    "Trained multi-agent RL policies for continuous control of electromagnetic spacecraft formations in simulation.",
-                    "Trained cloud segmentation models and validated them in space aboard ESA's OPS-SAT spacecraft.",
-                    "Collaborated with oceanographers to build a dataset of multispectral satellite images and trained models to detect ocean fronts. Published the results in IEEE TGRS.",
+                    "Trained multi-agent reinforcement learning policies for continuous control of electromagnetic spacecraft formations in simulation.",
+                    "Trained a U-Net for cloud segmentation and compared it with three other methods aboard ESA’s OPS-SAT spacecraft, measuring accuracy, power draw, and temperature rise in space.",
+                    "Collaborated with oceanographers to label multispectral satellite imagery and trained edge detection models to identify ocean fronts. Published the results in IEEE TGRS.",
                 ],
             },
             {
@@ -168,7 +175,7 @@ const siteConfig = {
                 location: "Mountain View, CA",
                 years: "2021",
                 bullets: [
-                    "Modeled integrated photonics to optimize the link budget for Taara's free-space optical network.",
+                    "Evaluated optical architectures and modeled integrated photonics to optimize the link budget for Taara’s free-space optical communications network.",
                 ],
             },
             // {
@@ -186,7 +193,7 @@ const siteConfig = {
         // Skills
         skills: {
             languages: "Python, C++, C",
-            frameworksAndInfrastructure: "PyTorch, CUDA, Docker, GCP",
+            frameworksAndInfrastructure: "PyTorch, CUDA, NumPy, SciPy, pandas, Git, Docker, GCP",
             researchAreas: "Deep learning, computer vision, foundation models, transformers, self-supervised learning, multimodal learning, reinforcement learning, planning under uncertainty",
         },
 
