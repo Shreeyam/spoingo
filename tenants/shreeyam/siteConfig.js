@@ -11,7 +11,7 @@ const siteConfig = {
     // ===================
     site: {
         title: "Shreeyam Kacker",
-        description: "Shreeyam Kacker is a Senior ML Research Engineer at Planet Labs working on vision foundation models, onboard inference, and autonomous planning.",
+        description: "Shreeyam Kacker is a machine learning researcher working on learning-based perception and planning under uncertainty for autonomous systems.",
         language: "en",
         // Shown under the "Blog" heading on /blog
         blogTagline: "Notes on technical sewing, research, software, and other projects.",
@@ -64,9 +64,9 @@ const siteConfig = {
         intro: "",
 
         paragraphs: [
-            `Hey, I'm Shreeyam. I'm a Senior ML Research Engineer at Planet Labs, where I train vision foundation models on satellite imagery and build onboard inference systems for spacecraft. I received my PhD from MIT's <a href="https://aeroastro.mit.edu/starlab/" target="_blank" class="underline hover:text-primary">STAR Lab</a>, where I worked with Prof. Kerri Cahoy on computer vision and planning under uncertainty for Earth-observing satellites.`,
+            `Hey, I'm Shreeyam. I am a machine learning researcher working on learning-based perception and planning under uncertainty for autonomous systems. I received my PhD from MIT's <a href="https://aeroastro.mit.edu/starlab/" target="_blank" class="underline hover:text-primary">STAR Lab</a>, with PI Prof. Kerri Cahoy, where my research focused on autonomous tasking formulations for Earth-observing satellites using computer vision, onboard planning, and edge ML.`,
 
-            `As the first engineer on Planet's edge computing team, I designed our onboard GPU platform. I also designed a secondary autonomy payload, wrote its flight software, and worked with manufacturing to qualify 30 flight units. My previous experience also includes photonics at <a href="https://x.company/" target="_blank" class="underline hover:text-primary">X, the moonshot factory</a> (formerly Google[x]).`,
+            `At Planet, I work on onboard ML, edge compute, and autonomy for high-resolution Earth-observing satellites. My previous experience also includes photonics at <a href="https://x.company/" target="_blank" class="underline hover:text-primary">X, the moonshot factory</a> (formerly Google[x]).`,
 
             `I started this blog for technical sewing projects. There are countless blogs from the early to mid 2010s that have been invaluable to my sewing journey, and I hope to contribute to that body of knowledge. I might occasionally write about fashion, research, or other topics also.`,
 
