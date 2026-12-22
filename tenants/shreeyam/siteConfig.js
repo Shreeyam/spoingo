@@ -142,11 +142,11 @@ const siteConfig = {
                 location: "San Francisco, CA",
                 years: "2022–Present",
                 bullets: [
-                    "Designed Planet’s onboard GPU platform as the first engineer on the edge computing team.",
+                    "Architected next-generation onboard compute platform using NVIDIA GPUs as the first hire on the edge compute team.",
                     "Radiation-tested NVIDIA Jetson Orin and Thor at the UC Davis cyclotron to qualify ML hardware for space operations; Thor results announced at NVIDIA GTC 2026.",
                     "Continued self-supervised pretraining of DINOv3 ViT-L on 20M RGB and panchromatic satellite scenes using PyTorch DDP across 8 NVIDIA Blackwell GPUs. In-domain linear probe scores improved by up to 8 percentage points over the original backbone.",
                     "Trained vision models for scene classification and change detection on Planet imagery.",
-                    "Distilled CLIP-style vision-language models to 8M parameters for onboard semantic filtering.",
+                    "Distilled CLIP-style vision-language models to 8M parameters for lightweight onboard semantic filtering of satellite data.",
                     "Deployed an onboard inference pipeline integrating NVIDIA GPUs, camera drivers, model serving, and the main flight computer.",
                     "Used programmable logic on an AMD Versal FPGA to downsample images and AI Engines to screen out cloudy and open-water tiles before GPU inference.",
                     "Built algorithms that use real-time vision predictions and a constraint-based planner to reschedule satellite imaging tasks.",
