@@ -143,7 +143,7 @@ const siteConfig = {
                 years: "2022–Present",
                 bullets: [
                     "Designed Planet’s onboard GPU platform as the first engineer on the edge computing team.",
-                    "Tested NVIDIA Jetson Orin and Thor for radiation tolerance at the UC Davis cyclotron. The Thor results were announced at NVIDIA GTC 2026.",
+                    "Radiation-tested NVIDIA Jetson Orin and Thor at the UC Davis cyclotron to qualify ML hardware for space operations; Thor results announced at NVIDIA GTC 2026.",
                     "Continued self-supervised pretraining of DINOv3 ViT-L on 20M RGB and panchromatic satellite scenes using PyTorch DDP across 8 NVIDIA Blackwell GPUs. In-domain linear probe scores improved by up to 8 percentage points over the original backbone.",
                     "Trained vision models for scene classification and change detection on Planet imagery.",
                     "Distilled CLIP-style vision-language models to 8M parameters for onboard semantic filtering.",
