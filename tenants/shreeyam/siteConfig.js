@@ -69,8 +69,6 @@ const siteConfig = {
             `At Planet, I work on onboard ML, edge compute, and autonomy for high-resolution Earth-observing satellites. My previous experience also includes photonics at <a href="https://x.company/" target="_blank" class="underline hover:text-primary">X, the moonshot factory</a> (formerly Google[x]).`,
 
             `I started this blog for technical sewing projects. There are countless blogs from the early to mid 2010s that have been invaluable to my sewing journey, and I hope to contribute to that body of knowledge. I might occasionally write about fashion, research, or other topics also.`,
-
-            `I wrote this blog platform called <a href="https://www.github.com/Shreeyam/spoingo" target="_blank" class="underline hover:text-primary">Spoingo</a>. I also host a tree-based productivity software called <a href="https://treetrack.xyz/" target="_blank" class="underline hover:text-primary">Treetrack</a>.`,
         ],
     },
 
@@ -140,7 +138,7 @@ const siteConfig = {
         experience: [
             {
                 company: "Planet Labs",
-                title: "Senior ML Research Engineer",
+                title: "ML Research Engineer",
                 location: "San Francisco, CA",
                 years: "2022–Present",
                 bullets: [
