@@ -11,7 +11,7 @@ const siteConfig = {
     // ===================
     site: {
         title: "Shreeyam Kacker",
-        description: "Shreeyam Kacker is a machine learning researcher working on learning-based perception and planning under uncertainty for autonomous systems.",
+        description: "Shreeyam Kacker is a Senior ML Research Engineer at Planet Labs working on vision foundation models, onboard inference, and autonomous planning.",
         language: "en",
         // Shown under the "Blog" heading on /blog
         blogTagline: "Notes on technical sewing, research, software, and other projects.",
@@ -27,7 +27,7 @@ const siteConfig = {
         location: "San Francisco",
         currentJob: "Planet Labs",
         education: "MIT",
-        email: "shreeyam [at] mit [dot] edu",
+        email: "shreeyamkacker [at] gmail [dot] com",
     },
 
     // ===================
@@ -64,9 +64,9 @@ const siteConfig = {
         intro: "",
 
         paragraphs: [
-            `Hey, I'm Shreeyam. I am a machine learning researcher working on learning-based perception and planning under uncertainty for autonomous systems. I received my PhD from MIT's <a href="https://aeroastro.mit.edu/starlab/" target="_blank" class="underline hover:text-primary">STAR Lab</a>, with PI Prof. Kerri Cahoy, where my research focused on autonomous tasking formulations for Earth-observing satellites using computer vision, onboard planning, and edge ML.`,
+            `Hey, I'm Shreeyam. I'm a Senior ML Research Engineer at Planet Labs, where I train vision foundation models on satellite imagery and build onboard inference systems for spacecraft. I received my PhD from MIT's <a href="https://aeroastro.mit.edu/starlab/" target="_blank" class="underline hover:text-primary">STAR Lab</a>, where I worked with Prof. Kerri Cahoy on computer vision and planning under uncertainty for Earth-observing satellites.`,
 
-            `At Planet, I work on onboard ML, edge compute, and autonomy for high-resolution Earth-observing satellites. My previous experience also includes photonics at <a href="https://x.company/" target="_blank" class="underline hover:text-primary">X, the moonshot factory</a> (formerly Google[x]).`,
+            `As the first engineer on Planet's edge computing team, I designed our onboard GPU platform. I also designed a secondary autonomy payload, wrote its flight software, and worked with manufacturing to qualify 30 flight units. My previous experience also includes photonics at <a href="https://x.company/" target="_blank" class="underline hover:text-primary">X, the moonshot factory</a> (formerly Google[x]).`,
 
             `I started this blog for technical sewing projects. There are countless blogs from the early to mid 2010s that have been invaluable to my sewing journey, and I hope to contribute to that body of knowledge. I might occasionally write about fashion, research, or other topics also.`,
 
@@ -109,13 +109,14 @@ const siteConfig = {
                 institution: "Massachusetts Institute of Technology (MIT)",
                 degrees: [
                     {
-                        title: "PhD Spacecraft Systems and Sensors, minor in AI and Computer Vision",
-                        years: "2024 - 2025",
+                        title: "PhD in Spacecraft Systems and Sensors, minor in AI and Computer Vision",
+                        years: "2025",
                         thesis: "Spacecraft Autonomy through Computer Vision and Onboard Planning",
+                        thesisUrl: "https://dspace.mit.edu/entities/publication/d1bdaecb-9f10-481a-998b-daba2bde5f64",
                     },
                     {
-                        title: "SM Aeronautics and Astronautics",
-                        years: "2020 - 2022",
+                        title: "SM in Aeronautics and Astronautics",
+                        years: "2022",
                         gpa: "5.0/5.0",
                     },
                 ],
@@ -124,8 +125,8 @@ const siteConfig = {
                 institution: "Imperial College London",
                 degrees: [
                     {
-                        title: "MEng Aeronautical Engineering with a Year Abroad",
-                        years: "2016 - 2020",
+                        title: "MEng in Aeronautical Engineering with a Year Abroad",
+                        years: "2020",
                         classification: "First Class Honours",
                     },
                 ],
@@ -136,37 +137,37 @@ const siteConfig = {
         experience: [
             {
                 company: "Planet Labs",
-                title: "ML Research Engineer",
+                title: "Senior ML Research Engineer",
                 location: "San Francisco, CA",
-                years: "2022 - 2024, 2025 - Present",
+                years: "2022–Present",
                 bullets: [
-                    "Fine-tuned DINOv2 vision transformer (ViT) foundation model on Planet satellite imagery for scene classification and change detection",
-                    "Distilled CLIP-style vision-language models to 8M parameters for lightweight onboard semantic filtering of satellite data",
-                    "Designed and implemented algorithms for onboard dynamic task rescheduling using vision model outputs as inputs to a constraint-based planner",
-                    "Deployed end-to-end inference pipeline for autonomous satellite operations, including model serving, camera drivers, and integration with the main flight computer",
-                    "Architected next-generation onboard compute platform using NVIDIA GPUs as the first hire on the edge compute team",
-                    "Radiation tested NVIDIA Jetson Orin and Thor at UC Davis cyclotron to qualify ML hardware for space operations; Thor results announced at NVIDIA GTC 2026",
+                    "Designed Planet's GPU platform for onboard machine learning as the edge computing team's first engineer. Tested NVIDIA Jetson Orin and Thor for radiation tolerance at the UC Davis cyclotron.",
+                    "Continued self-supervised pretraining of DINOv3 ViT-L on 20M RGB and panchromatic satellite scenes using PyTorch DDP for distributed training across 8 NVIDIA Blackwell GPUs. In-domain linear probe scores improved by up to 8 percentage points over the original backbone.",
+                    "Developed onboard inference systems for NVIDIA GPUs and AI Engines on AMD's Versal FPGA platform. Deployed a pipeline integrating camera drivers, model serving, and flight software.",
+                    "Integrated real-time vision predictions into constraint-based planning for autonomous satellite tasking.",
+                    "Designed and prototyped a secondary autonomy payload for spacecraft, wrote its flight software, and worked with the manufacturing team to build and qualify 30 flight units.",
                 ],
             },
             {
                 company: "MIT Space Telecommunications, Astronomy and Radiation Laboratory",
-                title: "PhD Student (PI: Prof. Kerri Cahoy)",
+                title: "Graduate Researcher (Advisor: Prof. Kerri Cahoy)",
                 location: "Cambridge, MA",
-                years: "2020 - 2025",
+                years: "2020–2025",
                 bullets: [
-                    "Trained multi-agent reinforcement learning policies for electromagnetic formation flight, treating spacecraft as collaborative embodied agents performing continuous control in simulation",
-                    "Developed reinforcement learning-based lookahead heuristics for dynamic task scheduling, outperforming greedy and analytic baselines on agile Earth-observing satellite constellations",
-                    "Designed, trained, and validated deep learning models for cloud segmentation deployed onboard ESA's OPS-SAT satellite; validated on-orbit with real imagery",
-                    "Created labeled dataset and trained edge detection models for ocean front detection from multi-spectral satellite imagery, published in IEEE TGRS",
+                    "Developed algorithms for planning under uncertainty using learned lookahead heuristics and mixed-integer optimization. Improved schedule utility by 40–100% over conventional scheduling for equally weighted targets.",
+                    "Developed a differentiable approach to constellation design by relaxing coverage and revisit objectives.",
+                    "Trained multi-agent RL policies for continuous control of electromagnetic spacecraft formations in simulation.",
+                    "Trained cloud segmentation models and validated them in space aboard ESA's OPS-SAT spacecraft.",
+                    "Collaborated with oceanographers to build a dataset of multispectral satellite images and trained models to detect ocean fronts. Published the results in IEEE TGRS.",
                 ],
             },
             {
                 company: "X Development LLC (formerly Google[x])",
-                title: "Intern @X",
+                title: "Intern",
                 location: "Mountain View, CA",
                 years: "2021",
                 bullets: [
-                    "Interned under Taara, a free-space optical communications project; conducted architecture analysis and modeled integrated photonics for link budget optimization",
+                    "Modeled integrated photonics to optimize the link budget for Taara's free-space optical network.",
                 ],
             },
             // {
@@ -183,9 +184,9 @@ const siteConfig = {
 
         // Skills
         skills: {
-            mlFrameworksAndTools: "PyTorch, JAX, CUDA, NumPy, SciPy, Pandas, Git, GCP, Docker",
-            programmingLanguages: "Python, C, C++",
-            methods: "DL, RL, CV, optimization, transformers, LLMs, VLMs, foundation models",
+            languages: "Python, C++, C",
+            frameworksAndInfrastructure: "PyTorch, CUDA, Docker, GCP",
+            researchAreas: "Deep learning, computer vision, foundation models, transformers, self-supervised learning, multimodal learning, reinforcement learning, planning under uncertainty",
         },
 
         // Projects & extracurricular activities
@@ -222,14 +223,12 @@ const siteConfig = {
                 authors: "Shreeyam Kacker, Kerri Cahoy",
                 note: "in prep.",
                 sortYear: 2027,
-                selected: true,
             },
             {
                 title: "Multi-Agent Reinforcement Learning for Spacecraft Electromagnetic Formation Flight with Transformer Policies",
                 authors: "Josef Biberstein, Shreeyam Kacker, Kerri Cahoy, Sertac Karaman",
                 note: "in prep.; targeting ICRA 2027",
                 sortYear: 2027,
-                selected: true,
             },
             {
                 title: "Folded Lightweight Actuator Positioning System (FLAPS)",
@@ -251,7 +250,6 @@ const siteConfig = {
                 note: "AIAA SCITECH 2022 Forum",
                 year: 2022,
                 url: "https://arc.aiaa.org/doi/10.2514/6.2022-0646",
-                selected: true,
             },
             {
                 title: "MOEMS-based lens-assisted beam steering for free-space optical communications",
@@ -283,7 +281,7 @@ const siteConfig = {
             },
             {
                 title: "Machine Learning Image Processing Algorithms Onboard OPS-SAT",
-                authors: "Shreeyam Kacker, Alex Meredith, Kerri Cahoy, Georges Labreche",
+                authors: "Shreeyam Kacker, Alex Meredith, Kerri Cahoy, Georges Labrèche",
                 note: "36th Annual AIAA/USU Conference on Small Satellites",
                 year: 2022,
                 url: "https://digitalcommons.usu.edu/smallsat/2022/all2022/65/",
@@ -316,7 +314,6 @@ const siteConfig = {
                 note: "IEEE Transactions on Geoscience and Remote Sensing 61",
                 year: 2023,
                 url: "https://ieeexplore.ieee.org/document/10124788",
-                selected: true,
             },
             {
                 title: "Optical Performance of Commercial Liquid Lens Assemblies in Microgravity",
@@ -370,7 +367,7 @@ const siteConfig = {
                 selected: true,
             },
             {
-                title: "Differentiable Satellite Constellation Design via Relaxed Coverage and Revisit Objectives",
+                title: "Differentiable Satellite Constellation Configuration via Relaxed Coverage and Revisit Objectives",
                 authors: "Shreeyam Kacker, Kerri Cahoy",
                 note: "arXiv:2604.19062",
                 year: 2026,

@@ -1,7 +1,9 @@
+import { isEditor } from '@/lib/cmsAuth';
 import fs from 'fs';
 import path from 'path';
 
 export async function POST(request) {
+    if (!isEditor(request)) return new Response('Unauthorized', { status: 401 });
     try {
         // Extract form data (including the file) from the request.
         const formData = await request.formData();

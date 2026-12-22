@@ -1,3 +1,4 @@
+import { isEditor } from '@/lib/cmsAuth';
 // src/app/api/images/upload/route.js
 import { NextResponse } from 'next/server';
 import { createImage } from '@/lib/db';
@@ -8,6 +9,7 @@ import fs from 'fs';
 
 
 export async function POST(request) {
+    if (!isEditor(request)) return new Response('Unauthorized', { status: 401 });
     try {
         const formData = await request.formData();
         const file = formData.get('file');

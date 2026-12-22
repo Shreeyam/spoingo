@@ -78,7 +78,7 @@ export function getPostById(id) {
 }
 
 export function getPostMetadataByID(ID) {
-  const stmt = db.prepare('SELECT id, title, slug, created_at, published_at, author, tags FROM posts WHERE id = ?');
+  const stmt = db.prepare('SELECT id, title, slug, created_at, published_at, author, tags FROM posts WHERE draft = 0 AND id = ?');
   return stmt.get(ID);
 }
 
@@ -88,7 +88,7 @@ export function getPostBySlug(slug) {
 }
 
 export function getPostMetadataBySlug(slug) {
-  const stmt = db.prepare('SELECT id, title, slug, created_at, published_at, author, tags FROM posts WHERE slug = ?');
+  const stmt = db.prepare('SELECT id, title, slug, created_at, published_at, author, tags FROM posts WHERE draft = 0 AND slug = ?');
   return stmt.get(slug);
 }
 

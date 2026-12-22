@@ -17,6 +17,7 @@ export async function generateMetadata({ params }) {
         post = await getPostMetadataBySlug(idorslug);
     }
 
+    if (!post) notFound();
     return { title: post.title };
 }
 

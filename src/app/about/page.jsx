@@ -8,6 +8,7 @@ import siteConfig from '@/config/siteConfig';
 
 // Skill category keys whose Title Case derivation needs a hand
 const SKILL_LABELS = {
+    frameworksAndInfrastructure: 'Frameworks & Infrastructure',
     mlFrameworksAndTools: 'ML Frameworks & Tools',
 };
 
@@ -51,7 +52,15 @@ export default function About() {
                                                 </div>
                                                 {degree.gpa && <p className="text-sm text-foreground/80">GPA: {degree.gpa}</p>}
                                                 {degree.classification && <p className="text-sm text-foreground/80">Degree Classification: {degree.classification}</p>}
-                                                {degree.thesis && <p className="text-sm text-foreground/80">Thesis: {degree.thesis}</p>}
+                                                {degree.thesis && (
+                                                    <p className="text-sm text-foreground/80">
+                                                        Thesis: {degree.thesisUrl ? (
+                                                            <a className="underline hover:text-primary" href={degree.thesisUrl}>
+                                                                {degree.thesis}
+                                                            </a>
+                                                        ) : degree.thesis}
+                                                    </p>
+                                                )}
                                             </div>
                                         ))}
                                     </div>

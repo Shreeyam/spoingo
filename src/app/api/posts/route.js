@@ -1,8 +1,10 @@
+import { isEditor } from '@/lib/cmsAuth';
 // src/app/api/posts/route.js
 import { NextResponse } from 'next/server';
 import { createPost, getPostsPaginated, getPosts } from '@/lib/db';
 
 export async function POST(request) {
+    if (!isEditor(request)) return new Response('Unauthorized', { status: 401 });
     try {
         const body = await request.json();
         const { title, slug, content, cover, draft } = body;

@@ -1,3 +1,4 @@
+import { isEditor } from '@/lib/cmsAuth';
 // src/app/api/posts/[id]/route.js
 import { NextResponse } from 'next/server';
 import { getPostById, updatePost, deletePost } from '@/lib/db';
@@ -7,7 +8,7 @@ export async function GET(request, { params }) {
         const { id } = await params;
         const post = getPostById(id);
 
-        if (!post) {
+        if (!post || (post.draft && !isEditor(request))) {
             return NextResponse.json({ error: 'Post not found' }, { status: 404 });
         }
 
@@ -19,6 +20,7 @@ export async function GET(request, { params }) {
 }
 
 export async function PUT(request, { params }) {
+    if (!isEditor(request)) return new Response('Unauthorized', { status: 401 });
     try {
         const { id } = await params;
         const body = await request.json();
@@ -45,6 +47,7 @@ export async function PUT(request, { params }) {
 }
 
 export async function DELETE(request, { params }) {
+    if (!isEditor(request)) return new Response('Unauthorized', { status: 401 });
     try {
         const { id } = await params;
         const post = getPostById(id);
